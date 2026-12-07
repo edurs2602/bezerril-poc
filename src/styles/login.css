@@ -1,0 +1,34 @@
+.login { min-height: 100vh; display: grid; grid-template-columns: 55fr 45fr; }
+.login-marca {
+  background: var(--pinho); color: #fff;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: var(--e4);
+  padding: var(--e10) var(--e14);
+}
+.login-nome { font-family: var(--serifa); font-weight: 600; font-size: clamp(64px, 9vw, 150px); line-height: 0.95; letter-spacing: -0.035em; }
+.login-sub { display: flex; flex-direction: column; gap: 2px; font-size: var(--t-corpo); color: #fff; }
+.login-main { background: var(--papel); display: flex; align-items: center; padding: var(--e10) var(--e8); }
+.login-miolo { width: 100%; max-width: 380px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--e10); }
+.login-miolo form { display: flex; flex-direction: column; gap: var(--e3); }
+.login h1 { font-family: var(--serifa); font-size: var(--t-pagina); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em; margin-bottom: var(--e2); }
+.login .botao[type="submit"] { flex: 1 1 100%; }
+.login .form-acoes { gap: var(--e3) var(--e4); }
+.erro-form { color: var(--lacre); font-weight: 600; font-size: var(--t-mini); }
+.ok-form { color: var(--sucesso); font-size: var(--t-mini); }
+.login-contas h2 { font-size: var(--t-corpo); font-weight: 600; padding-bottom: var(--e2); border-bottom: 2px solid var(--tinta); }
+.conta {
+  display: grid; grid-template-columns: 1fr auto; gap: 0 var(--e3); width: 100%; min-height: 44px; text-align: left;
+  background: none; border: 0; border-bottom: 1px solid var(--borda); padding: var(--e3) 0; cursor: pointer;
+}
+@media (hover: hover) { .conta:hover { background: var(--papel-2); box-shadow: var(--e3) 0 0 var(--papel-2), calc(-1 * var(--e3)) 0 0 var(--papel-2); } }
+.conta strong { font-weight: 600; color: var(--tinta); }
+.conta em { font-style: normal; font-size: var(--t-mini); color: var(--tinta-2); align-self: center; }
+.conta span { grid-column: 1 / -1; font-size: var(--t-mini); color: var(--tinta-2); }
+
+@media (max-width: 720px) {
+  .login { display: block; min-height: 0; }
+  .login-marca { height: 180px; padding: var(--e4) var(--e4) var(--e6); gap: var(--e2); }
+  .login-nome { font-size: clamp(56px, 22vw, 96px); }
+  .login-sub { flex-direction: row; gap: var(--e3); font-size: var(--t-mini); flex-wrap: wrap; }
+  .login-main { padding: var(--e8) var(--e4) var(--e10); display: block; }
+  .login-miolo { gap: var(--e8); }
+}
